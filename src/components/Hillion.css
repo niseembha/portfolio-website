@@ -1,0 +1,552 @@
+.hillion-dark {
+  --hillion-ink: #f6f0dd;
+  --hillion-muted: #d0d6c7;
+  --hillion-rule: #526157;
+  --hillion-accent: #edcd8c;
+  color: var(--hillion-ink);
+  background: #172b23;
+}
+
+.hillion-dark :focus-visible {
+  outline-color: var(--hillion-accent);
+}
+
+.hillion-dark .eyebrow {
+  color: var(--hillion-accent);
+}
+
+.hillion-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+  align-items: center;
+  margin-bottom: 24px;
+  border: 1px solid var(--hillion-rule);
+}
+
+.hillion-feature__media {
+  align-self: stretch;
+  background: #13241e;
+}
+
+.hillion-feature__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hillion-feature__body {
+  padding: clamp(28px, 4vw, 62px);
+}
+
+.hillion-feature h3,
+.hillion-hero h1 {
+  font-weight: 500;
+  line-height: 0.95;
+  letter-spacing: -0.075em;
+}
+
+.hillion-feature h3 {
+  margin-top: clamp(20px, 3vw, 42px);
+  font-size: clamp(58px, 7vw, 100px);
+}
+
+.hillion-feature__tagline {
+  max-width: 24ch;
+  margin-top: 16px;
+  font-size: clamp(19px, 2vw, 28px);
+  line-height: 1.22;
+  letter-spacing: -0.025em;
+}
+
+.hillion-tags,
+.hillion-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 24px;
+}
+
+.hillion-tags li {
+  padding: 6px 9px;
+  border: 1px solid var(--hillion-rule);
+  color: var(--hillion-muted);
+  font-size: 11px;
+}
+
+.hillion-actions {
+  gap: 10px 20px;
+}
+
+.hillion-play,
+.hillion-text-link {
+  display: inline-flex;
+  width: fit-content;
+  min-height: 44px;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.hillion-play {
+  padding: 10px 15px;
+  background: var(--hillion-accent);
+  color: #172b23;
+}
+
+.hillion-play:hover {
+  background: #ffe6b7;
+}
+
+.hillion-text-link {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.hillion-text-link:hover {
+  color: var(--hillion-accent);
+}
+
+.hillion-case {
+  --hillion-ink: #1a3026;
+  --hillion-muted: #4e594e;
+  --hillion-rule: #bfbeb1;
+  --hillion-accent: #46634e;
+  --hillion-space: clamp(64px, 8vw, 122px);
+  color: var(--hillion-ink);
+}
+
+.hillion-case figure,
+.hillion-case dl,
+.hillion-case dd {
+  margin: 0;
+}
+
+.hillion-case figure img,
+.hillion-case video {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #d5d9c9;
+}
+
+.hillion-case figure figcaption,
+.hillion-note {
+  color: var(--hillion-muted);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.hillion-case figure figcaption {
+  margin-top: 12px;
+}
+
+.hillion-case .eyebrow {
+  color: var(--hillion-accent);
+  line-height: 1.55;
+}
+
+.hillion-case h2,
+.hillion-case h3 {
+  font-weight: 500;
+  letter-spacing: -0.055em;
+  text-wrap: balance;
+}
+
+.hillion-case h2 {
+  font-size: clamp(38px, 5vw, 78px);
+  line-height: 0.99;
+}
+
+.hillion-case .eyebrow + h2 {
+  margin-top: 16px;
+}
+
+.hillion-case h3 {
+  font-size: clamp(24px, 2.6vw, 37px);
+  line-height: 1.07;
+}
+
+.hillion-section {
+  padding-block: var(--hillion-space);
+}
+
+.hillion-hero {
+  padding-top: clamp(92px, 9vw, 136px);
+}
+
+.hillion-hero .archive-back {
+  min-height: 44px;
+  color: var(--hillion-muted);
+}
+
+.hillion-hero .archive-back:hover {
+  color: var(--hillion-accent);
+}
+
+.hillion-hero__grid,
+.hillion-split,
+.hillion-yearbook__grid,
+.hillion-engineering__feature {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: clamp(28px, 5vw, 90px);
+}
+
+.hillion-hero__grid {
+  align-items: center;
+  margin-block: clamp(25px, 4vw, 60px);
+}
+
+.hillion-hero h1 {
+  margin-top: 16px;
+  font-size: clamp(74px, 11.7vw, 184px);
+}
+
+.hillion-hero h1:focus {
+  outline: none;
+}
+
+.hillion-hero__tagline {
+  max-width: 24ch;
+  margin-block: 20px 16px;
+  font-size: clamp(23px, 2.6vw, 40px);
+  line-height: 1.12;
+  letter-spacing: -0.035em;
+}
+
+.hillion-prose,
+.hillion-hero__tagline + p {
+  color: var(--hillion-muted);
+  font-size: clamp(16px, 1.4vw, 19px);
+  line-height: 1.62;
+}
+
+.hillion-hero__tagline + p {
+  max-width: 40ch;
+}
+
+.hillion-hero .hillion-play,
+.hillion-process .hillion-play {
+  margin-top: 25px;
+}
+
+.hillion-hero figure img,
+.hillion-gameplay figure :is(video, img) {
+  border: 1px solid var(--hillion-rule);
+}
+
+.hillion-meta {
+  display: grid;
+  grid-template-columns: 1fr 0.85fr 0.37fr 1.85fr;
+  gap: 18px 24px;
+  padding-block: 23px 30px;
+  border-top: 1px solid var(--hillion-rule);
+}
+
+.hillion-meta dt {
+  margin-bottom: 5px;
+  color: var(--hillion-accent);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.hillion-meta dd {
+  color: var(--hillion-muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.hillion-impact {
+  padding-block: clamp(35px, 5vw, 68px);
+  background: #e7eade;
+  border-bottom: 1px solid var(--hillion-rule);
+}
+
+.hillion-impact__heading {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 32px;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.hillion-impact__heading h2 {
+  font-size: clamp(29px, 3vw, 45px);
+}
+
+.hillion-case .hillion-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-block: 24px 14px;
+}
+
+.hillion-stats > div {
+  display: grid;
+  align-content: start;
+  gap: 5px;
+  padding-block: 12px;
+  border-top: 1px solid var(--hillion-rule);
+}
+
+.hillion-stats dt {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.hillion-stats dd:first-of-type {
+  grid-row: 1;
+  font-size: clamp(36px, 5vw, 77px);
+  line-height: 1;
+  letter-spacing: -0.065em;
+  font-variant-numeric: tabular-nums;
+}
+
+.hillion-stat-scope {
+  color: var(--hillion-muted);
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.hillion-split {
+  align-items: start;
+}
+
+.hillion-prose {
+  max-width: 64ch;
+}
+
+.hillion-prose p + p,
+.hillion-prose h3 + p {
+  margin-top: 14px;
+}
+
+.hillion-prose h3 {
+  color: var(--hillion-ink);
+}
+
+.hillion-campus,
+.hillion-engineering {
+  background: var(--color-canvas-muted);
+}
+
+.hillion-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: clamp(28px, 5vw, 62px);
+}
+
+.hillion-comparison__labels {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  padding-block: 10px;
+  border-top: 1px solid var(--hillion-rule);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--hillion-muted);
+}
+
+.hillion-campus__route {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: 24px;
+  margin-top: 38px;
+  padding-top: 24px;
+  border-top: 1px solid var(--hillion-rule);
+}
+
+.hillion-campus__route ol {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 0;
+  padding-left: 24px;
+  gap: 8px 26px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.hillion-campus__route li::marker {
+  color: var(--hillion-accent);
+  font-weight: 700;
+}
+
+.hillion-gameplay__note {
+  max-width: 66ch;
+  margin-top: 24px;
+  color: var(--hillion-muted);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.hillion-yearbook__grid {
+  align-items: center;
+}
+
+.hillion-yearbook .hillion-prose {
+  margin-top: 20px;
+}
+
+.hillion-engineering__feature {
+  align-items: start;
+  margin-top: 36px;
+}
+
+.hillion-case .hillion-benchmark {
+  padding: clamp(18px, 3vw, 38px);
+  background: var(--color-canvas);
+  border: 1px solid var(--hillion-rule);
+}
+
+.hillion-case .hillion-benchmark figcaption {
+  margin-top: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.hillion-benchmark__result {
+  margin-block: 14px 20px;
+  line-height: 1;
+}
+
+.hillion-benchmark__result strong {
+  display: block;
+  margin-bottom: 7px;
+  font-size: clamp(38px, 5.5vw, 76px);
+  font-weight: 500;
+  letter-spacing: -0.07em;
+}
+
+.hillion-benchmark dl > div {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  padding-bottom: 12px;
+  margin-bottom: 12px;
+  font-variant-numeric: tabular-nums;
+  font-size: 14px;
+}
+
+.hillion-benchmark__track {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 6px;
+  background: #dcded3;
+}
+
+.hillion-benchmark__track span {
+  display: block;
+  height: 100%;
+  background: #48674f;
+}
+
+.hillion-timing,
+.hillion-engineering__systems {
+  margin-top: clamp(32px, 5vw, 64px);
+  padding-top: clamp(28px, 4vw, 48px);
+  border-top: 1px solid var(--hillion-rule);
+}
+
+.hillion-flow {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+  padding: 0;
+  margin: 22px 0 0;
+  list-style: none;
+}
+
+.hillion-flow li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 60px;
+  padding: 9px 12px;
+  border: 1px solid var(--hillion-rule);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.hillion-flow li:not(:last-child)::after {
+  content: '→' / '';
+  color: var(--hillion-accent);
+}
+
+.hillion-engineering__systems {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px;
+}
+
+.hillion-process {
+  border-bottom: 1px solid var(--hillion-rule);
+}
+
+@media (max-width: 1000px) {
+  .hillion-meta {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .hillion-engineering__systems {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .hillion-feature,
+  .hillion-hero__grid,
+  .hillion-split,
+  .hillion-yearbook__grid,
+  .hillion-pair,
+  .hillion-campus__route,
+  .hillion-engineering__feature,
+  .hillion-engineering__systems {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hillion-feature__body {
+    padding: 23px 20px 26px;
+  }
+
+  .hillion-feature h3 {
+    margin-top: 16px;
+  }
+
+  .hillion-feature__media img {
+    height: auto;
+  }
+
+  .hillion-hero__grid {
+    margin-bottom: 22px;
+  }
+
+  .hillion-hero__tagline {
+    margin-top: 14px;
+  }
+
+  .hillion-case .hillion-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hillion-flow {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hillion-flow li {
+    min-height: 42px;
+  }
+
+  .hillion-flow li:not(:last-child)::after {
+    content: '↓' / '';
+  }
+}

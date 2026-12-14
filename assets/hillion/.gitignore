@@ -1,0 +1,4 @@
+# Keep original captures local. Only the optimized, reviewed media in web/ is published.
+/*.png
+/*.jpg
+/*.mov

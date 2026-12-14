@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { projects } from '../data/portfolio.js'
+import { HillionFeature } from './Hillion.jsx'
 import { ArrowUpRight, CloseIcon } from './Icons.jsx'
 
 function AppScreenViewer({ project, onClose }) {
@@ -246,14 +247,14 @@ export function ProjectShowcase() {
           <h2 id="projects-title">Built where the stakes get real.</h2>
           <div className="section-heading__aside">
             <p>
-              A focused selection across clinical AI, healthcare research, and electrical engineering. Open
-              each one for the thinking behind the build.
+              Selected work in game development, clinical AI, healthcare research, and electrical engineering.
             </p>
             <a className="archive-link" href="#/projects">
               All projects <ArrowUpRight size={18} />
             </a>
           </div>
         </div>
+        <HillionFeature />
         <div className="project-grid">
           {featuredProjects.map((project) => (
             <ProjectCard project={project} onOpen={setActiveProject} key={project.id} />

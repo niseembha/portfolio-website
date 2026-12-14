@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { education, experience, projects } from '../data/portfolio.js'
 import { EducationGrid, HonorsRecognition } from './EducationSection.jsx'
 import { ArrowUpRight } from './Icons.jsx'
+import { HillionFeature } from './Hillion.jsx'
 import { ExperienceList } from './ExperienceSection.jsx'
 import { ProjectCard, ProjectDialog } from './ProjectShowcase.jsx'
 
@@ -42,12 +43,13 @@ export function ProjectsArchive() {
         eyebrow="Project archive"
         title={<>All projects.<br /><em>No filler.</em></>}
         summary="A growing archive of systems, experiments, research, and tools—featured work and the useful builds in between."
-        count={projects.length}
+        count={projects.length + 1}
         countLabel="Projects documented"
         backHref="#projects"
       />
       <section className="archive-projects section-pad" aria-label="All projects">
         <div className="shell">
+          <HillionFeature />
           <div className="archive-section-label">
             <span>Index / {String(projects.length).padStart(2, '0')}</span>
             <span>Newest and featured first</span>
